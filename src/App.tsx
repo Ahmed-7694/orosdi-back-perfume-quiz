@@ -202,13 +202,13 @@ export default function App() {
 
       {/* Quiet Editorial Footer */}
       <footer className="border-t border-[#E6DFD3] bg-white">
-        <div className="mx-auto flex max-w-6xl flex-col sm:flex-row items-center justify-between gap-4 px-4 py-6 sm:px-6 text-xs text-[#665E55]">
+        <div className="mx-auto flex max-w-7xl flex-col sm:flex-row items-center justify-between gap-3 sm:gap-4 px-4 py-5 sm:px-6 lg:px-8 text-xs text-[#665E55] text-center sm:text-right">
           <p>© {new Date().getFullYear()} أورزدي باك | Orosdi Back — جميع الحقوق محفوظة</p>
-          <div className="flex flex-wrap items-center gap-5">
+          <div className="flex flex-wrap items-center justify-center gap-x-5 gap-y-1">
             <button
               type="button"
               onClick={handleStartQuiz}
-              className="hover:text-[#181512] transition-colors cursor-pointer"
+              className="min-h-[40px] inline-flex items-center hover:text-[#181512] transition-colors cursor-pointer"
             >
               اختبار العطور
             </button>
@@ -217,14 +217,14 @@ export default function App() {
               target="_blank"
               rel="noopener noreferrer"
               onClick={() => handleStoreClick()}
-              className="hover:text-[#181512] transition-colors"
+              className="min-h-[40px] inline-flex items-center hover:text-[#181512] transition-colors"
             >
               المتجر الإلكتروني
             </a>
             <button
               type="button"
               onClick={() => handleNavigate('admin')}
-              className="hover:text-[#181512] transition-colors cursor-pointer"
+              className="min-h-[40px] inline-flex items-center hover:text-[#181512] transition-colors cursor-pointer"
             >
               لوحة التحكم السريعة
             </button>

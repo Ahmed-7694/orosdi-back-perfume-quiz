@@ -155,9 +155,9 @@ export function AdminPanelView({
   };
 
   return (
-    <main className="mx-auto max-w-6xl px-4 py-8 sm:px-6 lg:py-10">
+    <main className="mx-auto max-w-7xl px-4 py-6 sm:px-6 sm:py-8 lg:px-8 lg:py-10">
       {/* Header Bar */}
-      <div className="flex flex-col gap-4 border-b border-[#E6DFD3] pb-6 sm:flex-row sm:items-center sm:justify-between">
+      <div className="flex flex-col gap-4 border-b border-[#E6DFD3] pb-6 md:flex-row md:items-center md:justify-between">
         <div>
           <button
             type="button"
@@ -242,7 +242,7 @@ export function AdminPanelView({
           </span>
         </div>
 
-        <div className="mt-5 grid gap-5 sm:grid-cols-3">
+        <div className="mt-5 grid gap-4 sm:gap-5 sm:grid-cols-2 lg:grid-cols-3">
           <div>
             <label
               htmlFor="admin-pixel-id"
@@ -438,7 +438,7 @@ export function AdminPanelView({
                     onChange={(e) =>
                       setNewPerfume((p) => ({ ...p, imageUrl: e.target.value }))
                     }
-                    className="min-h-[42px] flex-1 min-w-[220px] rounded-lg border border-[#D8CFC1] px-3 text-sm focus:border-[#9E7234] focus:outline-none"
+                    className="min-h-[42px] w-full sm:flex-1 sm:min-w-[220px] rounded-lg border border-[#D8CFC1] px-3 text-sm focus:border-[#9E7234] focus:outline-none"
                   />
                   {STUDIO_IMAGE_PRESETS.map((preset) => (
                     <button
@@ -493,8 +493,8 @@ export function AdminPanelView({
             >
               <div className="flex flex-col gap-5 lg:flex-row">
                 {/* Thumbnail Preview */}
-                <div className="flex items-start gap-4 lg:w-44 lg:flex-col shrink-0">
-                  <div className="h-24 w-24 lg:h-40 lg:w-44 overflow-hidden rounded-xl border border-[#E6DFD3] bg-[#FAF8F5] shrink-0">
+                <div className="flex flex-col sm:flex-row lg:flex-col items-start gap-3.5 sm:gap-4 lg:w-44 shrink-0">
+                  <div className="h-28 w-28 sm:h-24 sm:w-24 lg:h-40 lg:w-44 overflow-hidden rounded-xl border border-[#E6DFD3] bg-[#FAF8F5] shrink-0">
                     <SafeImage
                       src={perfume.imageUrl}
                       alt={perfume.name}

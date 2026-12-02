@@ -1,4 +1,11 @@
-import { ArrowLeft, CheckCircle2, ExternalLink, Gift, ShieldCheck, Truck } from 'lucide-react';
+import {
+  ArrowLeft,
+  CheckCircle2,
+  ExternalLink,
+  Gift,
+  ShieldCheck,
+  Truck,
+} from 'lucide-react';
 import {
   FRAGRANCE_FAMILIES,
   HERO_IMAGE_URL,
@@ -30,57 +37,57 @@ export function LandingView({
       : activeCatalog.slice(0, 3);
 
   return (
-    <main className="pb-16">
-      {/* Slim static Trust Bar (<= 40px height on desktop, clean wrap on mobile) */}
+    <main className="pb-12 sm:pb-16">
+      {/* Slim static Trust Bar */}
       <div className="border-b border-[#E6DFD3] bg-[#F3EFE8]">
-        <div className="mx-auto flex max-w-6xl flex-wrap items-center justify-center gap-x-6 gap-y-1.5 px-4 py-2 text-xs font-medium text-[#4A423A]">
+        <div className="mx-auto flex max-w-7xl flex-wrap items-center justify-center gap-x-4 sm:gap-x-6 gap-y-1.5 px-3 sm:px-6 lg:px-8 py-2 text-[11px] sm:text-xs font-medium text-[#4A423A] text-center">
           <span className="inline-flex items-center gap-1.5">
-            <Truck className="h-3.5 w-3.5 text-[#9E7234]" aria-hidden="true" />
-            توصيل مجاني لكل محافظات العراق
+            <Truck className="h-3.5 w-3.5 text-[#9E7234] shrink-0" aria-hidden="true" />
+            <span>توصيل مجاني لكل محافظات العراق</span>
           </span>
           <span className="hidden sm:inline text-[#C9BFB0]" aria-hidden="true">
             ·
           </span>
           <span className="inline-flex items-center gap-1.5">
-            <ShieldCheck className="h-3.5 w-3.5 text-[#9E7234]" aria-hidden="true" />
-            الدفع نقداً عند الاستلام
+            <ShieldCheck className="h-3.5 w-3.5 text-[#9E7234] shrink-0" aria-hidden="true" />
+            <span>الدفع نقداً عند الاستلام</span>
           </span>
           <span className="hidden sm:inline text-[#C9BFB0]" aria-hidden="true">
             ·
           </span>
           <span className="inline-flex items-center gap-1.5">
-            <Gift className="h-3.5 w-3.5 text-[#9E7234]" aria-hidden="true" />
-            هدية ZARA مجانية عند طلب عطرين
+            <Gift className="h-3.5 w-3.5 text-[#9E7234] shrink-0" aria-hidden="true" />
+            <span>هدية ZARA مجانية عند طلب عطرين</span>
           </span>
         </div>
       </div>
 
       {/* Luxury Split Hero Section */}
-      <section className="mx-auto max-w-6xl px-4 pt-8 pb-12 sm:px-6 lg:pt-12 lg:pb-16">
-        <div className="grid items-stretch gap-8 lg:grid-cols-12 lg:gap-12">
+      <section className="mx-auto max-w-7xl px-4 pt-6 pb-10 sm:px-6 sm:pt-10 sm:pb-14 lg:px-8 lg:pt-12 lg:pb-16">
+        <div className="grid items-stretch gap-7 sm:gap-9 lg:grid-cols-12 lg:gap-12">
           {/* Editorial Copy Column */}
           <div className="flex flex-col justify-center lg:col-span-6">
             <p className="text-xs sm:text-sm font-medium text-[#9E7234]">
               مستشار العطور الشخصي · أورزدي باك بغداد
             </p>
-            <h1 className="mt-3 font-display text-3xl sm:text-4xl lg:text-5xl font-extrabold leading-[1.2] tracking-tight text-[#181512]">
+            <h1 className="mt-2.5 sm:mt-3 font-display text-[clamp(1.75rem,4vw,3.15rem)] font-extrabold leading-[1.2] tracking-tight text-[#181512]">
               اكتشف بصمتك العطرية في ٣٠ ثانية
             </h1>
-            <p className="mt-4 max-w-xl text-base sm:text-lg leading-relaxed text-[#665E55]">
+            <p className="mt-3.5 sm:mt-4 max-w-xl text-sm sm:text-base lg:text-lg leading-relaxed text-[#665E55]">
               أجب عن ٥ أسئلة سريعة حول ذوقك وأجوائك المفضلة، وسيرشّح لك مستشار
               أورزدي باك العطري أدق ٣ عطور أصلية تناسب شخصيتك وتثبت في أجواء
               العراق.
             </p>
 
             {/* Primary CTA Cluster */}
-            <div className="mt-7 flex flex-col sm:flex-row items-stretch sm:items-center gap-3">
+            <div className="mt-6 sm:mt-7 flex flex-col sm:flex-row items-stretch sm:items-center gap-3">
               <button
                 type="button"
                 onClick={onStartQuiz}
-                className="inline-flex min-h-[52px] items-center justify-center gap-2.5 rounded-xl bg-[#181512] px-7 py-3.5 text-base font-semibold text-[#FAF8F5] shadow-sm transition-all duration-200 hover:bg-[#2F2923] active:scale-[0.98] whitespace-nowrap cursor-pointer"
+                className="inline-flex min-h-[50px] sm:min-h-[52px] items-center justify-center gap-2.5 rounded-xl bg-[#181512] px-6 sm:px-7 py-3.5 text-sm sm:text-base font-semibold text-[#FAF8F5] shadow-sm transition-all duration-200 hover:bg-[#2F2923] active:scale-[0.98] whitespace-nowrap cursor-pointer"
               >
                 <span>ابدأ اختبار العطور الآن</span>
-                <ArrowLeft className="h-4 w-4 text-[#D8B47A]" aria-hidden="true" />
+                <ArrowLeft className="h-4 w-4 text-[#D8B47A] shrink-0" aria-hidden="true" />
               </button>
 
               <a
@@ -88,33 +95,33 @@ export function LandingView({
                 target="_blank"
                 rel="noopener noreferrer"
                 onClick={() => onOpenStoreClick()}
-                className="inline-flex min-h-[52px] items-center justify-center gap-2 rounded-xl border border-[#D8CFC1] bg-white px-6 py-3.5 text-sm font-semibold text-[#181512] transition-colors hover:bg-[#F3EFE8] whitespace-nowrap"
+                className="inline-flex min-h-[50px] sm:min-h-[52px] items-center justify-center gap-2 rounded-xl border border-[#D8CFC1] bg-white px-5 sm:px-6 py-3.5 text-sm font-semibold text-[#181512] transition-colors hover:bg-[#F3EFE8] whitespace-nowrap"
               >
                 <span>تصفح المتجر مباشرة</span>
-                <ExternalLink className="h-4 w-4 text-[#665E55]" aria-hidden="true" />
+                <ExternalLink className="h-4 w-4 text-[#665E55] shrink-0" aria-hidden="true" />
               </a>
             </div>
 
             {/* Clean inline guarantees */}
-            <div className="mt-7 flex flex-wrap items-center gap-x-5 gap-y-2 border-t border-[#E6DFD3] pt-5 text-xs sm:text-sm text-[#665E55]">
+            <div className="mt-6 sm:mt-7 flex flex-wrap items-center gap-x-4 sm:gap-x-5 gap-y-2 border-t border-[#E6DFD3] pt-4 sm:pt-5 text-xs sm:text-sm text-[#665E55]">
               <span className="inline-flex items-center gap-1.5">
-                <CheckCircle2 className="h-4 w-4 text-[#9E7234]" aria-hidden="true" />
-                تحليل فوري لـ ٤ عائلات عطرية
+                <CheckCircle2 className="h-4 w-4 text-[#9E7234] shrink-0" aria-hidden="true" />
+                <span>تحليل فوري لـ ٤ عائلات عطرية</span>
               </span>
               <span className="inline-flex items-center gap-1.5">
-                <CheckCircle2 className="h-4 w-4 text-[#9E7234]" aria-hidden="true" />
-                عطور أصلية ١٠٠٪
+                <CheckCircle2 className="h-4 w-4 text-[#9E7234] shrink-0" aria-hidden="true" />
+                <span>عطور أصلية ١٠٠٪</span>
               </span>
               <span className="inline-flex items-center gap-1.5">
-                <CheckCircle2 className="h-4 w-4 text-[#9E7234]" aria-hidden="true" />
-                طلب مباشر عبر واتساب
+                <CheckCircle2 className="h-4 w-4 text-[#9E7234] shrink-0" aria-hidden="true" />
+                <span>طلب مباشر عبر واتساب</span>
               </span>
             </div>
           </div>
 
           {/* Editorial Media Column */}
           <div className="lg:col-span-6">
-            <div className="relative h-full min-h-[260px] sm:min-h-[340px] lg:min-h-[440px] overflow-hidden rounded-2xl border border-[#E6DFD3] bg-[#EBE4D8]">
+            <div className="relative aspect-[4/3] sm:aspect-[16/10] lg:aspect-auto lg:h-full lg:min-h-[430px] w-full overflow-hidden rounded-2xl border border-[#E6DFD3] bg-[#EBE4D8]">
               <SafeImage
                 src={HERO_IMAGE_URL}
                 alt="مجموعة عطور أورزدي باك الفاخرة على الحجر الطبيعي"
@@ -122,11 +129,11 @@ export function LandingView({
                 eager
                 className="h-full w-full object-cover"
               />
-              <div className="pointer-events-none absolute inset-x-0 bottom-0 bg-gradient-to-t from-[#181512]/80 via-[#181512]/35 to-transparent p-5 sm:p-6">
-                <p className="text-xs font-medium text-[#E5CFA8]">
+              <div className="pointer-events-none absolute inset-x-0 bottom-0 bg-gradient-to-t from-[#181512]/80 via-[#181512]/35 to-transparent p-4 sm:p-6">
+                <p className="text-[11px] sm:text-xs font-medium text-[#E5CFA8]">
                   تشكيلة مختارة بعناية · بغداد
                 </p>
-                <p className="mt-1 font-display text-base sm:text-lg font-bold text-white">
+                <p className="mt-1 font-display text-sm sm:text-lg font-bold text-white">
                   عبق التراث العراقي بتركيبات عطرية عالمية
                 </p>
               </div>
@@ -137,12 +144,12 @@ export function LandingView({
 
       {/* Value Propositions Section */}
       <section className="border-y border-[#E6DFD3] bg-white">
-        <div className="mx-auto grid max-w-6xl divide-y divide-[#E6DFD3] sm:grid-cols-3 sm:divide-y-0 sm:divide-x sm:divide-x-reverse">
-          <div className="px-6 py-7">
+        <div className="mx-auto grid max-w-7xl divide-y divide-[#E6DFD3] md:grid-cols-3 md:divide-y-0 md:divide-x md:divide-x-reverse">
+          <div className="px-4 py-6 sm:px-6 lg:px-8 lg:py-7">
             <span className="text-xs font-semibold text-[#9E7234] tabular-nums">
               01 · دقة الاختيار
             </span>
-            <h2 className="mt-2 font-display text-lg font-bold text-[#181512]">
+            <h2 className="mt-2 font-display text-base sm:text-lg font-bold text-[#181512]">
               استشارة عطرية مخصصة
             </h2>
             <p className="mt-1.5 text-sm leading-relaxed text-[#665E55]">
@@ -150,11 +157,11 @@ export function LandingView({
               لترشيح العطر الأنسب لك.
             </p>
           </div>
-          <div className="px-6 py-7">
+          <div className="px-4 py-6 sm:px-6 lg:px-8 lg:py-7">
             <span className="text-xs font-semibold text-[#9E7234] tabular-nums">
               02 · ضمان الأصالة
             </span>
-            <h2 className="mt-2 font-display text-lg font-bold text-[#181512]">
+            <h2 className="mt-2 font-display text-base sm:text-lg font-bold text-[#181512]">
               ثبات عالٍ وجودة مضمونة
             </h2>
             <p className="mt-1.5 text-sm leading-relaxed text-[#665E55]">
@@ -162,11 +169,11 @@ export function LandingView({
               في الأجواء الدافئة والباردة.
             </p>
           </div>
-          <div className="px-6 py-7">
+          <div className="px-4 py-6 sm:px-6 lg:px-8 lg:py-7">
             <span className="text-xs font-semibold text-[#9E7234] tabular-nums">
               03 · خدمة العراق الكاملة
             </span>
-            <h2 className="mt-2 font-display text-lg font-bold text-[#181512]">
+            <h2 className="mt-2 font-display text-base sm:text-lg font-bold text-[#181512]">
               توصيل مجاني وهدية ZARA
             </h2>
             <p className="mt-1.5 text-sm leading-relaxed text-[#665E55]">
@@ -180,14 +187,14 @@ export function LandingView({
       {/* Trending Scents Preview */}
       <section
         id="trending-scents"
-        className="mx-auto max-w-6xl px-4 pt-12 sm:px-6 lg:pt-16"
+        className="mx-auto max-w-7xl px-4 pt-10 sm:px-6 sm:pt-12 lg:px-8 lg:pt-16"
       >
-        <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4 border-b border-[#E6DFD3] pb-5">
+        <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-3 sm:gap-4 border-b border-[#E6DFD3] pb-4 sm:pb-5">
           <div>
             <p className="text-xs font-semibold text-[#9E7234]">
               الأكثر طلباً هذا الأسبوع
             </p>
-            <h2 className="mt-1 font-display text-2xl sm:text-3xl font-bold text-[#181512]">
+            <h2 className="mt-1 font-display text-xl sm:text-2xl lg:text-3xl font-bold text-[#181512]">
               لمحة من العطور الرائجة في أورزدي باك
             </h2>
           </div>
@@ -209,7 +216,7 @@ export function LandingView({
             </p>
           </div>
         ) : (
-          <div className="mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+          <div className="mt-6 sm:mt-8 grid grid-cols-1 gap-5 md:grid-cols-3 lg:gap-6">
             {featuredList.map((perfume) => {
               const family = FRAGRANCE_FAMILIES[perfume.primaryFamily];
               return (
@@ -217,7 +224,7 @@ export function LandingView({
                   key={perfume.id}
                   className="group flex flex-col overflow-hidden rounded-2xl border border-[#E6DFD3] bg-white transition-transform duration-200 hover:-translate-y-0.5"
                 >
-                  <div className="aspect-square w-full overflow-hidden bg-[#F3EFE8]">
+                  <div className="aspect-[4/3] sm:aspect-square w-full overflow-hidden bg-[#F3EFE8]">
                     <SafeImage
                       src={perfume.imageUrl}
                       alt={perfume.name}
@@ -225,20 +232,20 @@ export function LandingView({
                       className="h-full w-full object-cover transition-transform duration-300 group-hover:scale-[1.02]"
                     />
                   </div>
-                  <div className="flex flex-1 flex-col p-5">
-                    <div className="flex items-center gap-2 text-xs text-[#665E55]">
+                  <div className="flex flex-1 flex-col p-4 sm:p-5">
+                    <div className="flex flex-wrap items-center gap-x-2 gap-y-1 text-xs text-[#665E55]">
                       <span>{family.name}</span>
                       <span aria-hidden="true">·</span>
                       <span className="tabular-nums">{perfume.sizeMl} مل</span>
                     </div>
-                    <h3 className="mt-1.5 font-display text-lg font-bold text-[#181512]">
+                    <h3 className="mt-1.5 font-display text-base sm:text-lg font-bold text-[#181512]">
                       {perfume.name}
                     </h3>
                     <p className="mt-1.5 line-clamp-2 text-sm leading-relaxed text-[#665E55]">
                       {perfume.notesSummary}
                     </p>
 
-                    <div className="mt-auto pt-4 flex items-baseline justify-between gap-3 border-t border-[#F0EAE0]">
+                    <div className="mt-auto pt-4 flex flex-wrap items-baseline justify-between gap-2 border-t border-[#F0EAE0]">
                       <div className="flex items-baseline gap-2">
                         <span className="text-base font-bold text-[#181512] tabular-nums">
                           {formatIqd(perfume.priceIqd)}
