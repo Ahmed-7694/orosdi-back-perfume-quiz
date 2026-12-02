@@ -155,7 +155,7 @@ export function AdminPanelView({
   };
 
   return (
-    <main className="mx-auto max-w-7xl px-4 py-6 sm:px-6 sm:py-8 lg:px-8 lg:py-10">
+    <main className="w-full px-4 py-6 sm:px-6 sm:py-8 lg:px-10 xl:px-14 lg:py-10">
       {/* Header Bar */}
       <div className="flex flex-col gap-4 border-b border-[#E6DFD3] pb-6 md:flex-row md:items-center md:justify-between">
         <div>

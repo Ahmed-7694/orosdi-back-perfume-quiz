@@ -23,7 +23,7 @@ export function QuizView({
   const progressPct = Math.round(((currentStep + 1) / totalSteps) * 100);
 
   return (
-    <main className="mx-auto flex min-h-[calc(100dvh-56px)] max-w-4xl flex-col justify-between px-3.5 py-5 sm:px-6 sm:py-8 lg:py-10">
+    <main className="flex flex-1 w-full flex-col justify-between px-4 py-5 sm:px-6 sm:py-7 lg:px-10 xl:px-14 lg:py-8">
       <div>
         {/* Step Progress Indicator */}
         <div className="mb-6 sm:mb-8">

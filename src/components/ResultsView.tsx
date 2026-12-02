@@ -46,7 +46,7 @@ export function ResultsView({
   ];
 
   return (
-    <main className="mx-auto max-w-7xl px-4 py-6 sm:px-6 sm:py-10 lg:px-8 lg:py-12">
+    <main className="w-full px-4 py-6 sm:px-6 sm:py-8 lg:px-10 xl:px-14 lg:py-10">
       {/* Fragrance Family Profile Summary */}
       <section className="overflow-hidden rounded-2xl border border-[#E6DFD3] bg-white p-4 sm:p-8 lg:p-10">
         <div className="grid gap-6 sm:gap-8 lg:grid-cols-12 lg:items-center">

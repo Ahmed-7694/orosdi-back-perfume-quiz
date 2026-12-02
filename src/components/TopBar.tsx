@@ -18,8 +18,8 @@ export function TopBar({
   onScrollToTrending,
 }: TopBarProps) {
   return (
-    <header className="sticky top-0 z-40 h-14 border-b border-[#E6DFD3] bg-[#FAF8F5]/95 backdrop-blur-md">
-      <div className="mx-auto flex h-full max-w-7xl items-center justify-between gap-2 sm:gap-4 px-3 sm:px-6 lg:px-8 lg:gap-8">
+    <header className="sticky top-0 z-40 h-14 w-full border-b border-[#E6DFD3] bg-[#FAF8F5]/95 backdrop-blur-md">
+      <div className="flex h-full w-full items-center justify-between gap-2 sm:gap-4 px-3 sm:px-6 lg:px-10 xl:px-14 lg:gap-8">
         {/* Zone 1: Single-line brand wordmark with safe truncation on tiny screens */}
         <button
           type="button"

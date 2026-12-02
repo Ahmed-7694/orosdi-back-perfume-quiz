@@ -37,10 +37,10 @@ export function LandingView({
       : activeCatalog.slice(0, 3);
 
   return (
-    <main className="pb-12 sm:pb-16">
+    <main className="w-full pb-10 sm:pb-14">
       {/* Slim static Trust Bar */}
-      <div className="border-b border-[#E6DFD3] bg-[#F3EFE8]">
-        <div className="mx-auto flex max-w-7xl flex-wrap items-center justify-center gap-x-4 sm:gap-x-6 gap-y-1.5 px-3 sm:px-6 lg:px-8 py-2 text-[11px] sm:text-xs font-medium text-[#4A423A] text-center">
+      <div className="w-full border-b border-[#E6DFD3] bg-[#F3EFE8]">
+        <div className="flex w-full flex-wrap items-center justify-center gap-x-4 sm:gap-x-6 gap-y-1.5 px-3 sm:px-6 lg:px-10 xl:px-14 py-2 text-[11px] sm:text-xs font-medium text-[#4A423A] text-center">
           <span className="inline-flex items-center gap-1.5">
             <Truck className="h-3.5 w-3.5 text-[#9E7234] shrink-0" aria-hidden="true" />
             <span>توصيل مجاني لكل محافظات العراق</span>
@@ -63,8 +63,8 @@ export function LandingView({
       </div>
 
       {/* Luxury Split Hero Section */}
-      <section className="mx-auto max-w-7xl px-4 pt-6 pb-10 sm:px-6 sm:pt-10 sm:pb-14 lg:px-8 lg:pt-12 lg:pb-16">
-        <div className="grid items-stretch gap-7 sm:gap-9 lg:grid-cols-12 lg:gap-12">
+      <section className="w-full px-4 pt-5 pb-8 sm:px-6 sm:pt-8 sm:pb-10 lg:px-10 xl:px-14 lg:py-10">
+        <div className="grid items-stretch gap-6 sm:gap-8 lg:grid-cols-12 lg:gap-10">
           {/* Editorial Copy Column */}
           <div className="flex flex-col justify-center lg:col-span-6">
             <p className="text-xs sm:text-sm font-medium text-[#9E7234]">
@@ -143,9 +143,9 @@ export function LandingView({
       </section>
 
       {/* Value Propositions Section */}
-      <section className="border-y border-[#E6DFD3] bg-white">
-        <div className="mx-auto grid max-w-7xl divide-y divide-[#E6DFD3] md:grid-cols-3 md:divide-y-0 md:divide-x md:divide-x-reverse">
-          <div className="px-4 py-6 sm:px-6 lg:px-8 lg:py-7">
+      <section className="w-full border-y border-[#E6DFD3] bg-white">
+        <div className="grid w-full divide-y divide-[#E6DFD3] md:grid-cols-3 md:divide-y-0 md:divide-x md:divide-x-reverse">
+          <div className="px-4 py-6 sm:px-6 lg:px-10 xl:px-14 lg:py-7">
             <span className="text-xs font-semibold text-[#9E7234] tabular-nums">
               01 · دقة الاختيار
             </span>
@@ -157,7 +157,7 @@ export function LandingView({
               لترشيح العطر الأنسب لك.
             </p>
           </div>
-          <div className="px-4 py-6 sm:px-6 lg:px-8 lg:py-7">
+          <div className="px-4 py-6 sm:px-6 lg:px-10 xl:px-14 lg:py-7">
             <span className="text-xs font-semibold text-[#9E7234] tabular-nums">
               02 · ضمان الأصالة
             </span>
@@ -169,7 +169,7 @@ export function LandingView({
               في الأجواء الدافئة والباردة.
             </p>
           </div>
-          <div className="px-4 py-6 sm:px-6 lg:px-8 lg:py-7">
+          <div className="px-4 py-6 sm:px-6 lg:px-10 xl:px-14 lg:py-7">
             <span className="text-xs font-semibold text-[#9E7234] tabular-nums">
               03 · خدمة العراق الكاملة
             </span>
@@ -187,7 +187,7 @@ export function LandingView({
       {/* Trending Scents Preview */}
       <section
         id="trending-scents"
-        className="mx-auto max-w-7xl px-4 pt-10 sm:px-6 sm:pt-12 lg:px-8 lg:pt-16"
+        className="w-full px-4 pt-8 sm:px-6 sm:pt-10 lg:px-10 xl:px-14 lg:pt-12"
       >
         <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-3 sm:gap-4 border-b border-[#E6DFD3] pb-4 sm:pb-5">
           <div>

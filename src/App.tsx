@@ -150,7 +150,7 @@ export default function App() {
   };
 
   return (
-    <div className="min-h-screen flex flex-col bg-[#FAF8F5] text-[#181512]">
+    <div className="min-h-dvh w-full flex flex-col bg-[#FAF8F5] text-[#181512]">
       <TopBar
         currentScreen={screen}
         storeUrl={config.storeUrl}
@@ -159,7 +159,7 @@ export default function App() {
         onScrollToTrending={handleScrollToTrending}
       />
 
-      <div className="flex-1">
+      <div className="flex-1 flex flex-col w-full">
         {screen === 'landing' && (
           <LandingView
             catalog={config.catalog}
@@ -201,14 +201,14 @@ export default function App() {
       </div>
 
       {/* Quiet Editorial Footer */}
-      <footer className="border-t border-[#E6DFD3] bg-white">
-        <div className="mx-auto flex max-w-7xl flex-col sm:flex-row items-center justify-between gap-3 sm:gap-4 px-4 py-5 sm:px-6 lg:px-8 text-xs text-[#665E55] text-center sm:text-right">
+      <footer className="w-full border-t border-[#E6DFD3] bg-white">
+        <div className="flex w-full flex-col sm:flex-row items-center justify-between gap-2 sm:gap-4 px-4 py-4 sm:px-6 lg:px-10 xl:px-14 text-xs text-[#665E55] text-center sm:text-right">
           <p>© {new Date().getFullYear()} أورزدي باك | Orosdi Back — جميع الحقوق محفوظة</p>
           <div className="flex flex-wrap items-center justify-center gap-x-5 gap-y-1">
             <button
               type="button"
               onClick={handleStartQuiz}
-              className="min-h-[40px] inline-flex items-center hover:text-[#181512] transition-colors cursor-pointer"
+              className="min-h-[38px] inline-flex items-center hover:text-[#181512] transition-colors cursor-pointer"
             >
               اختبار العطور
             </button>
@@ -217,14 +217,14 @@ export default function App() {
               target="_blank"
               rel="noopener noreferrer"
               onClick={() => handleStoreClick()}
-              className="min-h-[40px] inline-flex items-center hover:text-[#181512] transition-colors"
+              className="min-h-[38px] inline-flex items-center hover:text-[#181512] transition-colors"
             >
               المتجر الإلكتروني
             </a>
             <button
               type="button"
               onClick={() => handleNavigate('admin')}
-              className="min-h-[40px] inline-flex items-center hover:text-[#181512] transition-colors cursor-pointer"
+              className="min-h-[38px] inline-flex items-center hover:text-[#181512] transition-colors cursor-pointer"
             >
               لوحة التحكم السريعة
             </button>
